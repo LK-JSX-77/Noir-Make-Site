@@ -1,17 +1,17 @@
 @charset "UTF-8";
 @font-face {
   font-family: "Limelight";
-  src: url(/Fonts/Limelight/Limelight-Regular.ttf);
+  src: url(../Fonts/Limelight/Limelight-Regular.ttf);
   font-weight: 400;
 }
 @font-face {
   font-family: "Roboto Flex";
-  src: url(/Fonts/Roboto_Flex/RobotoFlex-VariableFont_GRAD\,XOPQ\,XTRA\,YOPQ\,YTAS\,YTDE\,YTFI\,YTLC\,YTUC\,opsz\,slnt\,wdth\,wght.ttf);
+  src: url(../Fonts/Roboto_Flex/RobotoFlex-VariableFont_GRAD\,XOPQ\,XTRA\,YOPQ\,YTAS\,YTDE\,YTFI\,YTLC\,YTUC\,opsz\,slnt\,wdth\,wght.ttf);
   font-weight: 400;
 }
 @font-face {
   font-family: "Red Hat Display";
-  src: url(/Fonts/Red_Hat_Display/RedHatDisplay-VariableFont_wght.ttf);
+  src: url(../Fonts/Red_Hat_Display/RedHatDisplay-VariableFont_wght.ttf);
   font-weight: 400;
 }
 * {
@@ -920,7 +920,7 @@ main .section__four .services__cart .services__cart__img {
   border-radius: 5px;
 }
 main .section__four .services__cart .src_1 {
-  background-image: url(/styles/style__photo/allec-gomes-2F3JgwHM0nU-unsplash_1.webp);
+  background-image: url(../styles/style__photo/allec-gomes-2F3JgwHM0nU-unsplash_1.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -929,7 +929,7 @@ main .section__four .services__cart .src_1 {
   background-origin: border-box;
 }
 main .section__four .services__cart .src_2 {
-  background-image: url(/styles/style__photo/mahmudul-hasan-1iWgvKXpVh4-unsplash.webp);
+  background-image: url(../styles/style__photo/mahmudul-hasan-1iWgvKXpVh4-unsplash.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -938,7 +938,7 @@ main .section__four .services__cart .src_2 {
   background-origin: border-box;
 }
 main .section__four .services__cart .src_3 {
-  background-image: url(/styles/style__photo/krisztian-tabori-IyaNci0CyRk-unsplash.webp);
+  background-image: url(../styles/style__photo/krisztian-tabori-IyaNci0CyRk-unsplash.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
@@ -947,7 +947,7 @@ main .section__four .services__cart .src_3 {
   background-origin: border-box;
 }
 main .section__four .services__cart .src_4 {
-  background-image: url(/styles/style__photo/immo-wegmann-eWuUwZWuWvE-unsplash.webp);
+  background-image: url(../styles/style__photo/immo-wegmann-eWuUwZWuWvE-unsplash.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
