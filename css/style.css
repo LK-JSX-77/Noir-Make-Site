@@ -859,8 +859,6 @@ main .section__three .rvb_3 .star__svg:not(.sv_1, .sv_2, .sv_3, .sv_4) {
 main .section__four {
   -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
-  -webkit-transform: translateZ(0);
-  transform: translateZ(0);
   scroll-margin-top: 110px;
   margin-top: 30vh;
   display: -webkit-box;
