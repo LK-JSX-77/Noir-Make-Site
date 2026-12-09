@@ -919,7 +919,7 @@ main .section__four .services__cart .services__cart__img {
   height: 39vh;
   border-radius: 5px;
 }
-main .section__four .services__cart .src_1 {
+main .section__four .src_1 {
   background-image: url(../styles/style__photo/allec-gomes-2F3JgwHM0nU-unsplash_1.webp);
   background-position: center;
   background-repeat: no-repeat;
@@ -928,7 +928,7 @@ main .section__four .services__cart .src_1 {
   background-clip: border-box;
   background-origin: border-box;
 }
-main .section__four .services__cart .src_2 {
+main .section__four .src_2 {
   background-image: url(../styles/style__photo/mahmudul-hasan-1iWgvKXpVh4-unsplash.webp);
   background-position: center;
   background-repeat: no-repeat;
@@ -937,7 +937,7 @@ main .section__four .services__cart .src_2 {
   background-clip: border-box;
   background-origin: border-box;
 }
-main .section__four .services__cart .src_3 {
+main .section__four .src_3 {
   background-image: url(../styles/style__photo/krisztian-tabori-IyaNci0CyRk-unsplash.webp);
   background-position: center;
   background-repeat: no-repeat;
@@ -946,7 +946,7 @@ main .section__four .services__cart .src_3 {
   background-clip: border-box;
   background-origin: border-box;
 }
-main .section__four .services__cart .src_4 {
+main .section__four .src_4 {
   background-image: url(../styles/style__photo/immo-wegmann-eWuUwZWuWvE-unsplash.webp);
   background-position: center;
   background-repeat: no-repeat;
