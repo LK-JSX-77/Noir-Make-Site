@@ -857,6 +857,10 @@ main .section__three .rvb_3 .star__svg:not(.sv_1, .sv_2, .sv_3, .sv_4) {
 }
 
 main .section__four {
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  -webkit-transform: translateZ(0);
+  transform: translateZ(0);
   scroll-margin-top: 110px;
   margin-top: 30vh;
   display: -webkit-box;
@@ -883,6 +887,8 @@ main .section__four {
   padding: 15px;
 }
 main .section__four .services__cart {
+  -webkit-mask-image: -webkit-radial-gradient(white, black);
+isolation: isolate;
   margin-top: 10vh;
   width: 24%;
   height: 100%;
@@ -904,8 +910,6 @@ main .section__four .services__cart {
   -ms-flex-wrap: wrap;
       flex-wrap: wrap;
   gap: 19px;
-   -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
   border-right: 1px solid rgb(175, 175, 175);
   -webkit-transition: all 700ms ease-in-out;
   transition: all 700ms ease-in-out;
