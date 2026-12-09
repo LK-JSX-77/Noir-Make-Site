@@ -1424,7 +1424,7 @@ footer .footer__block .footer__img__block img {
   main .section__one {
     width: 100%;
     height: auto;
-    gap: 15px;
+    gap: 30px;
     padding: 15px;
     -ms-flex-wrap: wrap;
         flex-wrap: wrap;
