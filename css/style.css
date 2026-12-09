@@ -1443,7 +1443,7 @@ footer .footer__block .footer__img__block img {
     width: 90vw;
     left: 5vw;
     top: auto;
-    bottom: 15px;
+    bottom: -10px;
   }
   main .section__one .block_1 img {
     -o-object-fit: cover;
