@@ -904,6 +904,8 @@ main .section__four .services__cart {
   -ms-flex-wrap: wrap;
       flex-wrap: wrap;
   gap: 19px;
+   -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
   border-right: 1px solid rgb(175, 175, 175);
   -webkit-transition: all 700ms ease-in-out;
   transition: all 700ms ease-in-out;
